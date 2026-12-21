@@ -4,13 +4,71 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Register | Zoo Street Skaters</title>
-  <meta name="description" content="Zoo Street Skaters: komunitas inline skating di Surabaya. Roll together. Grow together.">
+  <meta name="description" content="Daftar menjadi anggota komunitas inline skating Zoo Street Skaters Surabaya. Roll together. Grow together.">
   <link rel="icon" type="image/png" href="img/logo/Logo_zoo_lama.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+  <style>
+    .register-card-alert {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.5rem;
+      border-radius: var(--radius-md);
+      background-color: rgba(240, 68, 155, 0.12);
+      border: 1px solid rgba(240, 68, 155, 0.55);
+      color: var(--white);
+      font-size: 0.95rem;
+    }
+
+    .register-card-alert i {
+      color: var(--pink);
+      font-size: 1.15rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .register-card-alert ul {
+      margin: 0.35rem 0 0;
+      padding-left: 1.1rem;
+    }
+
+    .register-step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: var(--radius-sm);
+      background: var(--purple);
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.85rem;
+    }
+
+    @media (max-width: 575.98px) {
+      .register-card {
+        padding: 1.5rem;
+      }
+
+      .register-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .register-submit-btn {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+  </style>
 </head>
 <body data-bs-theme="dark">
   <a class="skip-link" href="#main">Lewati ke konten utama</a>
@@ -54,30 +112,186 @@
     <section class="page-hero">
       <div class="container">
         <h1 class="display-font">JOIN THE SKATE COMMUNITY.</h1>
-        <p class="lead">Start your skating journey and become part of the Zoo Street Skaters community. Cukup kirim pesan pribadi (DM) lewat Instagram.</p>
-        <a class="btn btn-zss btn-lg mt-3" href="https://ig.me/m/zoostreetskaters" target="_blank" rel="noopener">Chat via Instagram DM</a>
+        <p class="lead">Daftar sebagai anggota baru Zoo Street Skaters Surabaya. Terbuka untuk semua usia dan level—dari pemula sampai skater berpengalaman.</p>
       </div>
     </section>
 
-    <!-- Section 2: How to Join -->
-    <section class="section">
+    <!-- Section 2: Registration Form -->
+    <section class="section" aria-labelledby="form-heading">
       <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-7">
-            <h2 class="display-font mb-4">CARA BERGABUNG</h2>
-            <ol class="join-steps">
-              <li><strong>Kirim DM</strong> ke Instagram <a href="https://www.instagram.com/zoostreetskaters/" target="_blank" rel="noopener">@zoostreetskaters</a>.</li>
-              <li><strong>Perkenalkan dirimu</strong> dan tanyakan jadwal sesi terbaru.</li>
-              <li><strong>Datang ke sesi</strong> pilihanmu. Pemula sangat diterima, dan kamu bisa mencoba sepatu roda dulu sebelum membeli.</li>
-            </ol>
+        <!-- Quick Connect Bar -->
+        <div class="register-connect-bar">
+          <div class="register-connect-bar-info">
+            <span class="register-connect-bar-badge">
+              <i class="bi bi-lightning-charge-fill" aria-hidden="true"></i> Info Cepat
+            </span>
+            <p class="register-connect-bar-text mb-0">
+              Ada pertanyaan sebelum mendaftar? Hubungi admin lewat WhatsApp atau DM Instagram:
+            </p>
           </div>
-          <div class="col-lg-5">
-            <h2 class="h4">Perlu tahu</h2>
-            <ul>
-              <li>Terbuka untuk semua usia dan tingkat kemampuan.</li>
-              <li>Lihat hari dan lokasi di <a href="activities.html">halaman Activities</a>. Jam pelaksanaan dikonfirmasi lewat DM.</li>
-              <li>Tidak ada biaya atau formulir yang perlu diisi di website ini.</li>
-            </ul>
+          <div class="register-connect-bar-actions flex-wrap">
+            <a
+              class="register-bar-btn register-bar-btn-wa"
+              href="https://wa.me/6285850131912?text=Halo%20min,%20mau%20tanya%20soal%20pendaftaran%20Zoo%20Street%20Skaters!"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-whatsapp" aria-hidden="true"></i> WhatsApp
+            </a>
+            <a
+              class="register-bar-btn register-bar-btn-ig"
+              href="https://ig.me/m/zoostreetskaters"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-instagram" aria-hidden="true"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="register-direct-divider">
+          <span>Formulir Pendaftaran Anggota</span>
+        </div>
+
+        <div class="register-layout">
+          <div class="register-card">
+            <header class="register-form-header">
+              <span class="site-eyebrow">
+                <i class="bi bi-person-plus-fill" aria-hidden="true"></i> Registrasi Baru
+              </span>
+              <h2 class="register-form-title mt-2" id="form-heading">Gabung Zoo Street Skaters</h2>
+              <p class="text-secondary mb-0">
+                Lengkapi data diri di bawah ini. Pendaftaranmu akan masuk antrean verifikasi admin dengan status <strong>pending</strong>.
+              </p>
+            </header>
+
+            <form class="register-form" action="register.php" method="post">
+              <div class="register-field">
+                <label for="reg-nama" class="register-label">
+                  Nama Lengkap <span class="register-required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="reg-nama"
+                  name="nama_lengkap"
+                  class="register-input"
+                  placeholder="Contoh: Budi Santoso"
+                  maxlength="100"
+                  required
+                  autocomplete="name"
+                >
+              </div>
+
+              <div class="register-grid-2col">
+                <div class="register-field">
+                  <label for="reg-email" class="register-label">
+                    Email <span class="register-required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="reg-email"
+                    name="email"
+                    class="register-input"
+                    placeholder="nama@email.com"
+                    maxlength="100"
+                    required
+                    autocomplete="email"
+                    aria-describedby="email-help"
+                  >
+                  <span id="email-help" class="register-help">
+                    Gunakan email aktif. Satu email hanya dapat dipakai untuk satu pendaftaran.
+                  </span>
+                </div>
+
+                <div class="register-field">
+                  <label for="reg-hp" class="register-label">
+                    No. HP / WhatsApp <span class="register-required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="reg-hp"
+                    name="no_hp"
+                    class="register-input"
+                    placeholder="Contoh: 081234567890"
+                    maxlength="20"
+                    pattern="[0-9+\-\s()]{8,20}"
+                    required
+                    autocomplete="tel"
+                    aria-describedby="hp-help"
+                  >
+                  <span id="hp-help" class="register-help">
+                    Nomor aktif untuk konfirmasi verifikasi dari pengurus komunitas.
+                  </span>
+                </div>
+              </div>
+
+              <div class="register-field">
+                <label for="reg-alasan" class="register-label">
+                  Alasan Bergabung <span class="text-secondary fw-normal small">(Opsional)</span>
+                </label>
+                <textarea
+                  id="reg-alasan"
+                  name="alasan_bergabung"
+                  class="register-textarea"
+                  rows="4"
+                  placeholder="Ceritakan singkat motivasimu ingin bergabung, pengalaman skating, atau sesi yang ingin dicoba..."
+                  aria-describedby="alasan-help"
+                ></textarea>
+                <span id="alasan-help" class="register-help">
+                  Pemula sangat diterima—tuliskan juga kalau kamu baru ingin belajar dari nol.
+                </span>
+              </div>
+
+              <div class="register-agree-box">
+                <label class="register-agree-label" for="reg-agree">
+                  <input
+                    type="checkbox"
+                    id="reg-agree"
+                    name="agree_terms"
+                    value="1"
+                    class="register-choice-input"
+                    required
+                  >
+                  <span>
+                    Saya menyatakan data yang diisi benar, bersedia dihubungi admin untuk proses verifikasi, serta siap menjaga keselamatan dan etika bersama komunitas. <span class="register-required" aria-hidden="true">*</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="register-actions flex-wrap gap-3">
+                <button type="submit" class="btn site-btn site-btn-primary register-submit-btn">
+                  Kirim Pendaftaran <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                </button>
+                <a class="btn site-btn site-btn-secondary" href="activities.html">
+                  <i class="bi bi-calendar-event me-2" aria-hidden="true"></i> Lihat Jadwal
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Section 3: Alur Pendaftaran -->
+        <div class="row g-4 mt-5">
+          <div class="col-md-4">
+            <article class="zss-info-card h-100">
+              <span class="register-step-badge">1</span>
+              <h3 class="h5 text-uppercase mb-2">Isi Formulir</h3>
+              <p class="text-secondary small mb-0">Lengkapi nama lengkap, email unik, nomor WhatsApp aktif, dan alasan bergabung.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="zss-info-card h-100">
+              <span class="register-step-badge">2</span>
+              <h3 class="h5 text-uppercase mb-2">Verifikasi Admin</h3>
+              <p class="text-secondary small mb-0">Data masuk dengan status pending dan akan ditinjau pengurus untuk diterima sebagai anggota.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="zss-info-card h-100">
+              <span class="register-step-badge">3</span>
+              <h3 class="h5 text-uppercase mb-2">Ikut Sesi Bareng</h3>
+              <p class="text-secondary small mb-0">Setelah terverifikasi, kamu siap meluncur di sesi rutin. Cek lokasi dan hari di <a href="activities.html">halaman Activities</a>.</p>
+            </article>
           </div>
         </div>
       </div>
