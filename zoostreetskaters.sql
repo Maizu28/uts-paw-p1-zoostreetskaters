@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 21, 2026 at 05:27 AM
+-- Generation Time: Dec 21, 2026 at 06:29 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.1.10
 
@@ -35,6 +35,15 @@ CREATE TABLE `galery` (
   `uploaded_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+--
+-- Dumping data for table `galery`
+--
+
+INSERT INTO `galery` (`id_galery`, `judul`, `file_media`, `deskripsi`, `uploaded_at`) VALUES
+(1, 'Titik Nol Kota Lama', 'titiknol_kotalama.jpg', 'Dokumentasi sesi cruising dan kumpul komunitas di Titik Nol Kota Lama Surabaya.', '2026-12-21 06:11:36'),
+(2, 'Latihan Slalom Cone', 'slalom_1.png', 'Sesi latihan teknik dasar slalom bersama anggota komunitas Zoo Street Skaters.', '2026-12-21 06:11:36'),
+(3, 'Skatepark Ketabang', 'skatepark_ketabang_1.png', 'Kegiatan latihan rutin dan freeskate di Skatepark Ketabang Surabaya.', '2026-12-21 06:11:36');
+
 -- --------------------------------------------------------
 
 --
@@ -50,6 +59,13 @@ CREATE TABLE `jadwal` (
   `waktu_selesai` varchar(20) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `lokasi` varchar(150) COLLATE utf8mb4_unicode_ci NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+--
+-- Dumping data for table `jadwal`
+--
+
+INSERT INTO `jadwal` (`id_jadwal`, `nama_event`, `deskripsi`, `hari`, `waktu_mulai`, `waktu_selesai`, `lokasi`) VALUES
+(2, 'test 1', 'hanya coba coba', 'Jumat', '19:30', '22:00', 'idk');
 
 -- --------------------------------------------------------
 
@@ -99,6 +115,13 @@ CREATE TABLE `users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`id_user`, `nama_lengkap`, `email`, `password`, `no_hp`, `role`, `created_at`) VALUES
+(1, 'Dimas Pratama', 'admin@zoostreetskater.id', '$2y$10$llGDCkN8IZUyVPnmaz/46.aEb0UHgpA2GK6L0F4CpkqihzvlS6O1.', '081234567890', 'admin', '2026-12-21 06:11:36');
+
+--
 -- Indexes for dumped tables
 --
 
@@ -143,13 +166,13 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `galery`
 --
 ALTER TABLE `galery`
-  MODIFY `id_galery` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_galery` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `jadwal`
 --
 ALTER TABLE `jadwal`
-  MODIFY `id_jadwal` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_jadwal` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT for table `pendaftaran`
@@ -161,13 +184,13 @@ ALTER TABLE `pendaftaran`
 -- AUTO_INCREMENT for table `rekap_event`
 --
 ALTER TABLE `rekap_event`
-  MODIFY `id_rekap` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_rekap` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id_user` int NOT NULL AUTO_INCREMENT;
+  MODIFY `id_user` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- Constraints for dumped tables
